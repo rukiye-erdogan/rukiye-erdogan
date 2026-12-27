@@ -12,6 +12,8 @@ My focus is on modern data engineering, metadata processing, dashboard developme
 
 ### 💳 Credit Reporting & Financial Data Quality Pipeline
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://credit-reporting-data-pipeline.streamlit.app)
+
 [![Credit Reporting Pipeline CI](https://github.com/rukiye-erdogan/credit-reporting-data-pipeline/actions/workflows/pipeline-ci.yml/badge.svg?branch=main)](https://github.com/rukiye-erdogan/credit-reporting-data-pipeline/actions/workflows/pipeline-ci.yml)
 
 [![Credit Reporting Pipeline](https://raw.githubusercontent.com/rukiye-erdogan/credit-reporting-data-pipeline/main/assets/Credit_Reporting_Cover.png)](https://github.com/rukiye-erdogan/credit-reporting-data-pipeline)
