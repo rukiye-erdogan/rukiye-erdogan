@@ -10,6 +10,46 @@ My focus is on modern data engineering, metadata processing, dashboard developme
 
 ## 🚀 Featured Projects
 
+### 💳 Credit Reporting & Financial Data Quality Pipeline
+
+[![Credit Reporting Pipeline CI](https://github.com/rukiye-erdogan/credit-reporting-data-pipeline/actions/workflows/pipeline-ci.yml/badge.svg?branch=main)](https://github.com/rukiye-erdogan/credit-reporting-data-pipeline/actions/workflows/pipeline-ci.yml)
+
+[![Credit Reporting Pipeline](https://raw.githubusercontent.com/rukiye-erdogan/credit-reporting-data-pipeline/main/assets/Credit_Reporting_Cover.png)](https://github.com/rukiye-erdogan/credit-reporting-data-pipeline)
+
+End-to-end financial data engineering portfolio project demonstrating reproducible credit data processing, automated financial reconciliation, data quality validation, dimensional modeling and interactive business intelligence.
+
+**Project Results**
+
+| Metric | Result |
+|---|---:|
+| Historical customer records | 30,000 |
+| Monthly financial observations | 180,000 |
+| Reconciled source values | 750,000 |
+| Automated tests passed | 30/30 |
+| Automated pipeline stages | 10 |
+| dbt data models | 5 |
+
+**Highlights**
+
+- 🐍 Python Data Engineering
+- 🗄 PostgreSQL & SQL Transformations
+- 🏗 dbt Analytics Engineering
+- 🔍 Source-to-Target Financial Reconciliation
+- 🛡 Automated Data Quality Validation
+- 📊 Interactive Streamlit & Plotly Dashboards
+- 🐳 Docker & Docker Compose
+- ⚙️ GitHub Actions CI/CD
+- 🔄 Idempotent Data Ingestion
+- 📂 Data Lineage & Technical Documentation
+
+**Repository**
+
+https://github.com/rukiye-erdogan/credit-reporting-data-pipeline
+
+---
+
+
+
 ### 🎧 Acoustic Dataset Explorer
 
 Professional open-source data engineering project for collecting, validating, standardising and analysing acoustic metadata.
@@ -65,7 +105,7 @@ https://github.com/rukiye-erdogan/istanbul-housing-market-analytics-pipeline
 | Area | Technologies |
 |---|---|
 | Programming | Python • SQL |
-| Data Engineering | Pandas • PySpark • SQLite • PostgreSQL |
+| Data Engineering | Pandas • PySpark • SQLite • PostgreSQL • dbt |
 | Cloud | Microsoft Azure • Databricks |
 | Dashboards | Streamlit • Plotly • Tableau |
 | Containerisation | Docker • Docker Compose |
