@@ -152,11 +152,9 @@ https://www.clickasnap.com/profile/Rukiye
 
 ## 🌍 Location
 
-🇩🇪 Germany • 🇹🇷 Turkey
+🇩🇪 Germany • 🇹🇷 Türkiye
 
-Open to remote, hybrid and international opportunities.
-
-Available for roles in Germany and Turkey.
+Open to fully remote opportunities worldwide.
 
 ---
 
