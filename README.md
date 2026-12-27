@@ -117,14 +117,6 @@ https://github.com/rukiye-erdogan/istanbul-housing-market-analytics-pipeline
 
 ---
 
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=rukiye-erdogan&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak">
-</p>
-
----
-
 ## 🎯 Current Focus
 
 - 📊 Business Intelligence
