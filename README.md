@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/Profile_Banner.png" width="100%" alt="Rukiye Erdogan - Data Engineering and Analytics Portfolio">
+</p>
+
 # Hi, I'm Rukiye Erdogan 👋
 
 ### Business Data Analyst • Analytics Engineer • Big Data Engineer
@@ -8,7 +12,57 @@ My focus is on modern data engineering, metadata processing, dashboard developme
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
+
+<!-- PORTFOLIO_OVERVIEW -->
+
+<table>
+<tr>
+<td width="50%" align="center">
+<a href="https://github.com/rukiye-erdogan/credit-reporting-data-pipeline">
+<img src="assets/Credit_Reporting_Cover.png" width="100%" alt="Credit Reporting">
+</a>
+<br>
+<strong>Credit Reporting & Financial Data Quality</strong>
+<br>
+Python · PostgreSQL · dbt · Docker
+</td>
+<td width="50%" align="center">
+<a href="https://github.com/rukiye-erdogan/acoustic-dataset-explorer">
+<img src="assets/Acoustic_Dataset_Explorer_Cover.png" width="100%" alt="Acoustic Dataset Explorer">
+</a>
+<br>
+<strong>Acoustic Dataset Explorer</strong>
+<br>
+Python · Metadata · Streamlit · Docker
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<a href="https://github.com/rukiye-erdogan/istanbul-housing-market-analytics-pipeline">
+<img src="assets/Istanbul_Housing_Market_Cover.png" width="75%" alt="Istanbul Housing Market">
+</a>
+<br>
+<strong>Istanbul Housing Market Analytics</strong>
+<br>
+Python · Tableau · ETL · Telegram
+</td>
+<td width="50%" align="center">
+<a href="https://public.tableau.com/app/profile/rukiye.erdogan/vizzes">
+<img src="assets/ClickASnap_Cover.png" width="100%" alt="ClickASnap Analytics">
+</a>
+<br>
+<strong>ClickASnap User Engagement Analytics</strong>
+<br>
+Tableau · Business Intelligence · KPIs
+</td>
+</tr>
+</table>
+
+---
+
+## Project Details
+
 
 ### 💳 Credit Reporting & Financial Data Quality Pipeline
 
@@ -16,7 +70,7 @@ My focus is on modern data engineering, metadata processing, dashboard developme
 
 [![Credit Reporting Pipeline CI](https://github.com/rukiye-erdogan/credit-reporting-data-pipeline/actions/workflows/pipeline-ci.yml/badge.svg?branch=main)](https://github.com/rukiye-erdogan/credit-reporting-data-pipeline/actions/workflows/pipeline-ci.yml)
 
-[![Credit Reporting Pipeline](https://raw.githubusercontent.com/rukiye-erdogan/credit-reporting-data-pipeline/main/assets/Credit_Reporting_Cover.png)](https://github.com/rukiye-erdogan/credit-reporting-data-pipeline)
+
 
 End-to-end financial data engineering portfolio project demonstrating reproducible credit data processing, automated financial reconciliation, data quality validation, dimensional modeling and interactive business intelligence.
 
@@ -53,6 +107,8 @@ https://github.com/rukiye-erdogan/credit-reporting-data-pipeline
 
 
 ### 🎧 Acoustic Dataset Explorer
+
+
 
 Professional open-source data engineering project for collecting, validating, standardising and analysing acoustic metadata.
 
@@ -95,6 +151,25 @@ End-to-end data engineering and analytics pipeline for collecting, processing an
 **Repository**
 
 https://github.com/rukiye-erdogan/istanbul-housing-market-analytics-pipeline
+
+---
+
+### ClickASnap User Engagement Analytics
+
+Business intelligence project focused on user engagement,
+content performance and interactive data visualisation.
+
+**Highlights**
+
+- Tableau Dashboard Development
+- User Engagement Analysis
+- KPI Analysis
+- Content Performance
+- Business Intelligence
+
+**Tableau Portfolio**
+
+https://public.tableau.com/app/profile/rukiye.erdogan/vizzes
 
 ---
 
@@ -167,7 +242,7 @@ https://github.com/rukiye-erdogan
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rukiye-erdogan&label=Profile+Views&color=2E8B57&style=for-the-badge" alt="Profile views">
+  <img src="https://komarev.com/ghpvc/?username=rukiye-erdogan&label=Profile+Views&color=80558C&style=for-the-badge" alt="Profile views">
 </p>
 
 ---
